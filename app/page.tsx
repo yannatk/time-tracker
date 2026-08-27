@@ -1,6 +1,9 @@
-import ActivityItem from './components/activityItem';
-import Header from './components/header';
-import StatsCard from './components/statsCard';
+import ActivityItem from './components/ActivityItem';
+import Header from './components/Header';
+import StatsCard from './components/StatsCard';
+import Timer from './components/Timer';
+
+
 
 const stats = [
   {
@@ -43,6 +46,7 @@ export default function Home() {
   return (
     <main>
       <Header />
+      <Timer />
       <main className="mx-auto max-w-7xl px-6 py-10">
         <div>
           <h2 className="text-3xl font-bold">
