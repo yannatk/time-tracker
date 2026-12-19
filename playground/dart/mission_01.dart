@@ -1,6 +1,6 @@
 /*
  * Mission 01 - Time Tracker
- * 
+ * Daily Work Summary
  * This program calculates the total billable hours and revenue for a day of work.
  * It tracks the number of sessions, total duration, break duration, and calculates
  * the average session time, daily revenue, and whether the daily goal has been reached.
