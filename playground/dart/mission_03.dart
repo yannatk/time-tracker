@@ -1,6 +1,6 @@
 /*
  * Mission 03 - Time Tracker
-
+ * Add multiple sessions registration and calculate total revenue
  */
 
 import 'dart:io';
